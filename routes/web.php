@@ -11,8 +11,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::view('dashboard', 'dashboard')->name('dashboard');
 });
 
-Route::get('/gede', [GedeController::class, 'index']);
 Route::get('/dyestha', [DyesthaController::class, 'index']);
 Route::get('/eka', [EkaController::class, 'index']);
+
+// Route CRUD Manajemen Keuangan Gede
+Route::resource('gede', GedeController::class)->except(['create', 'show']);
 
 require __DIR__.'/settings.php';
