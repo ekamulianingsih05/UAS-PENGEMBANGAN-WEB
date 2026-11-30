@@ -12,6 +12,9 @@ Route::middleware(['auth', 'verified'])->group(function () {
 });
 
 Route::get('/dyestha', [DyesthaController::class, 'index']);
+Route::post('/dyestha', [DyesthaController::class, 'store']);
+Route::put('/dyestha/{id}', [DyesthaController::class, 'update']);
+Route::delete('/dyestha/{id}', [DyesthaController::class, 'destroy']);
 Route::get('/eka', [EkaController::class, 'index']);
 
 // Route CRUD Manajemen Keuangan Gede
