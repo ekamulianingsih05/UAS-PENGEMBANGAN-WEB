@@ -15,7 +15,7 @@
                 <h1 class="text-2xl font-bold text-slate-900">Manajemen Keuangan</h1>
                 <p class="text-sm text-slate-500">Modul CRUD Pribadi — Gede</p>
             </div>
-            <a href="{{ url('/') }}" class="text-sm text-indigo-600 hover:text-indigo-800 font-medium">
+            <a href="{{ url('/gede') }}" class="text-sm text-indigo-600 hover:text-indigo-800 font-medium">
                 &larr; Kembali ke Beranda
             </a>
         </div>
