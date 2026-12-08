@@ -2,24 +2,22 @@
 
 namespace Database\Seeders;
 
-use App\Models\User;
-use Illuminate\Database\Console\Seeds\WithoutModelEvents;
+use App\Models\DyesthaItem;
+use App\Models\SkincareEka;
+use App\Models\KeuanganGede;
 use Illuminate\Database\Seeder;
 
 class DatabaseSeeder extends Seeder
 {
-    use WithoutModelEvents;
-
     /**
      * Seed the application's database.
      */
     public function run(): void
     {
-        // User::factory(10)->create();
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        // Generate masing-masing 20 data faker
+        DyesthaItem::factory(20)->create();
+        SkincareEka::factory(20)->create();
+        KeuanganGede::factory(20)->create();
     }
 }
