@@ -15,9 +15,9 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
 
-        // Generate masing-masing 20 data faker
-        DyesthaItem::factory(20)->create();
-        SkincareEka::factory(20)->create();
-        KeuanganGede::factory(20)->create();
+        // Generate masing-masing 100 data faker
+        DyesthaItem::factory(100)->create();
+        SkincareEka::factory(100)->create();
+        KeuanganGede::factory(100)->create();
     }
 }

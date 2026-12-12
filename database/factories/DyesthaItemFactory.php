@@ -13,13 +13,16 @@ class DyesthaItemFactory extends Factory
     {
         $aksi = fake()->randomElement([
             'Perancangan', 'Implementasi', 'Pengujian', 'Perbaikan',
-            'Optimasi', 'Integrasi', 'Dokumentasi', 'Pembaruan'
+            'Optimasi', 'Integrasi', 'Dokumentasi', 'Pembaruan',
+            'Validasi', 'Konfigurasi', 'Refaktorisasi', 'Penyesuaian',
         ]);
 
         $modul = fake()->randomElement([
             'Halaman Dashboard Utama', 'Fitur Pencarian Data', 'Validasi Form Input',
             'Sistem Autentikasi Pengguna', 'Struktur Tabel Database', 'Tampilan Responsif Mobile',
-            'Fitur Ekspor Laporan', 'Middleware Hak Akses', 'Notifikasi Aksi CRUD'
+            'Fitur Ekspor Laporan', 'Middleware Hak Akses', 'Notifikasi Aksi CRUD',
+            'Pagination Daftar Data', 'Filter Kategori dan Tanggal', 'Halaman Detail Data',
+            'Manajemen Session Pengguna', 'Query Eloquent dan Relasi',
         ]);
 
         $keteranganList = [
@@ -28,11 +31,16 @@ class DyesthaItemFactory extends Factory
             'Melakukan pengecekan ulang terhadap tampilan antarmuka pada berbagai ukuran layar.',
             'Menyelesaikan bug minor yang ditemukan saat pengujian bersama tim.',
             'Menyusun struktur kode agar lebih rapi dan mudah dikelola ke depannya.',
+            'Mempercepat waktu muat halaman dengan merapikan pemanggilan data dari database.',
+            'Menambahkan pesan peringatan yang informatif ketika input pengguna tidak valid.',
+            'Menyelaraskan gaya komponen tombol dan tabel dengan panduan desain aplikasi.',
+            'Memastikan hak akses setiap pengguna berjalan sesuai peran masing-masing.',
+            'Melengkapi catatan teknis penggunaan fitur untuk kebutuhan presentasi proyek.',
         ];
 
         return [
             'judul' => "{$aksi} {$modul}",
-            'keterangan' => fake()->optional(0.8)->randomElement($keteranganList),
+            'keterangan' => fake()->optional(0.85)->randomElement($keteranganList),
         ];
     }
 }
